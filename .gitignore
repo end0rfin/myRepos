@@ -1,47 +1,81 @@
-# Windows image file caches
-Thumbs.db
-ehthumbs.db
+```
+# Dependencies
+node_modules/
 
-# Folder config file
-Desktop.ini
+# Build artifacts
+dist/
+build/
+target/
 
-# Recycle Bin used on file shares
-$RECYCLE.BIN/
+# Environment variables
+.env
+.env.local
+.env.*
 
-# Windows Installer files
-*.cab
-*.msi
-*.msm
-*.msp
+# Logs
+*.log
 
-# Windows shortcuts
-*.lnk
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
 
-# =========================
-# Operating System Files
-# =========================
+# IDE specific
+.vscode/
+.idea/
+*.swp
+*.swo
 
-# OSX
-# =========================
-
+# OS generated
 .DS_Store
-.AppleDouble
-.LSOverride
+Thumbs.db
 
-# Thumbnails
-._*
+# Python specific
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
 
-# Files that might appear in the root of a volume
-.DocumentRevisions-V100
-.fseventsd
-.Spotlight-V100
-.TemporaryItems
-.Trashes
-.VolumeIcon.icns
+# Temporary files
+*.tmp
+*.temp
+*.bak
 
-# Directories potentially created on remote AFP share
-.AppleDB
-.AppleDesktop
-Network Trash Folder
-Temporary Items
-.apdisk
+# Package lock files
+package-lock.json
+
+# MyPy cache
+.mypy_cache/
+
+# Pytest cache
+.pytest_cache/
+
+# Gradle
+.gradle/
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+```
