@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Silent Check SSO</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: sans-serif;
+      }
+      .status {
+        position: absolute;
+        top: 10px;
+        left: 10px;
+        font-size: 12px;
+        color: #666;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="status">Silent SSO check in progress...</div>
+    <script>
+      // Этот файл используется Keycloak для тихой проверки SSO сессии
+      parent.postMessage({
+        type: 'keycloak:silent-check',
+        status: 'initialized'
+      }, window.location.origin);
+    </script>
+  </body>
+</html>
