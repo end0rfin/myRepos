@@ -1,47 +1,43 @@
-# Windows image file caches
-Thumbs.db
-ehthumbs.db
+```
+# Dependencies
+node_modules/
 
-# Folder config file
-Desktop.ini
+# Build outputs
+dist/
+build/
+coverage/
+htmlcov/
 
-# Recycle Bin used on file shares
-$RECYCLE.BIN/
+# Environment variables
+.env
+.env.local
+.env.*
 
-# Windows Installer files
-*.cab
-*.msi
-*.msm
-*.msp
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
 
-# Windows shortcuts
-*.lnk
+# Logs
+*.log
 
-# =========================
-# Operating System Files
-# =========================
+# Python cache (if any Python components exist)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
-# OSX
-# =========================
+# TypeScript/JavaScript build artifacts
+*.tsbuildinfo
 
+# OS generated files
 .DS_Store
-.AppleDouble
-.LSOverride
+Thumbs.db
 
-# Thumbnails
-._*
-
-# Files that might appear in the root of a volume
-.DocumentRevisions-V100
-.fseventsd
-.Spotlight-V100
-.TemporaryItems
-.Trashes
-.VolumeIcon.icns
-
-# Directories potentially created on remote AFP share
-.AppleDB
-.AppleDesktop
-Network Trash Folder
-Temporary Items
-.apdisk
+# Testing
+.mypy_cache/
+.pytest_cache/
+coverage.xml
+```
